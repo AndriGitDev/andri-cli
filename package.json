@@ -49,13 +49,13 @@
     "postcss": "$postcss",
     "@babel/core": "^7.29.7",
     "@eslint/config-array": {
-      "minimatch@10": "11.0.8"
+      "minimatch@10": "11.0.10"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch@10": "11.0.8"
+      "minimatch@10": "11.0.10"
     },
     "eslint": {
-      "minimatch@10": "11.0.8"
+      "minimatch@10": "11.0.10"
     }
   }
 }
